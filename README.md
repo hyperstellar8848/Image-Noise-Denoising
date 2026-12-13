@@ -36,6 +36,9 @@ A Python-based image processing application that demonstrates six different type
 | Exponential | Bilateral Filter |
 | Uniform | Bilateral Filter |
 
+## Original Picture
+<img src="Original_Picture.jpg" width=400>
+
 ## Results
 
 ### Gaussian
